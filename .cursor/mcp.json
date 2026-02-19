@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "practice-mcp-server": {
+      "type": "stdio",
+      "command": "npm",
+      "args": ["run", "server:start"],
+      "cwd": "${workspaceFolder}",
+      "dev": {
+        "watch": "dist/**/*.js",
+        "debug": { "type": "node" }
+      },
+      "env": {}
+    }
+  }
+}

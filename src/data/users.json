@@ -1,0 +1,86 @@
+[
+  {
+    "id": "1",
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "address": "123 Main St, Anytown, USA",
+    "phone": "123-456-7890"
+  },
+  {
+    "id": "2",
+    "name": "Jane Doe",
+    "email": "jane.doe@example.com",
+    "address": "456 Main St, Anytown, USA",
+    "phone": "123-456-7890"
+  },
+  {
+    "id": "3",
+    "name": "Jim Doe",
+    "email": "jim.doe@example.com",
+    "address": "789 Main St, Anytown, USA",
+    "phone": "123-456-7890"
+  },
+  {
+    "id": "4",
+    "name": "Jill Doe",
+    "email": "jill.doe@example.com",
+    "address": "101 Main St, Anytown, USA",
+    "phone": "123-456-7890"
+  },
+  {
+    "id": "5",
+    "name": "Jack Doe",
+    "email": "jack.doe@example.com",
+    "address": "123 Main St, Anytown, USA",
+    "phone": "123-456-7890"
+  },
+  {
+    "id": "6",
+    "name": "Mustafa",
+    "email": "mustafa@gmail.com",
+    "address": "asdasdasfasd",
+    "phone": "12123123123"
+  },
+  {
+    "id": "7",
+    "name": "Saffet",
+    "email": "saffet@gmail.com",
+    "address": "saffetistanasdasd",
+    "phone": "1231231231"
+  },
+  {
+    "id": "8",
+    "name": "Mustafa Yigit Guzel",
+    "email": "mustafa@example.com",
+    "address": "123 Example Street, Istanbul",
+    "phone": "+90 555 123 4567"
+  },
+  {
+    "id": "9",
+    "name": "Alex Rivera",
+    "email": "alex.rivera@mail.example",
+    "address": "42 Oak Lane, Seattle WA 98101",
+    "phone": "+1 206 555 0192"
+  },
+  {
+    "id": "10",
+    "name": "Sally Johnson",
+    "email": "sally.johnson@example.com",
+    "address": "742 Evergreen Terrace, Springfield",
+    "phone": "+1-555-234-5678"
+  },
+  {
+    "id": "11",
+    "name": "Jordan Blake",
+    "email": "jordan.blake@mail.example",
+    "address": "55 Pine Ave, Austin TX 78701",
+    "phone": "+1 512 555 0283"
+  },
+  {
+    "id": "12",
+    "name": "Sam Rivera",
+    "email": "sam.rivera@example.com",
+    "address": "100 Maple Dr, Denver CO 80202",
+    "phone": "+1 303 555 0142"
+  }
+]
