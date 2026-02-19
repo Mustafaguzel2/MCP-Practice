@@ -3,12 +3,16 @@
   "version": "0.1.0",
   "description": "Template for TypeScript project using Node.js v24",
   "private": true,
+  "type": "module",
   "scripts": {
     "server:build": "tsc",
     "server:build:watch": "tsc --watch",
     "server:start": "node dist/server.js",
     "server:dev": "tsx src/server.ts",
-    "server:inspect": "set DANGEROUSLY_OMIT_AUTH=true && npx @modelcontextprotocol/inspector npm run server:dev"
+    "server:inspect": "set DANGEROUSLY_OMIT_AUTH=true && npx @modelcontextprotocol/inspector npm run server:dev",
+    "client:dev": "tsx src/client.ts",
+    "client:start": "node dist/client.js",
+    "client:inspect": "set DANGEROUSLY_OMIT_AUTH=true && npx @modelcontextprotocol/inspector npm run client:dev"
   },
   "engines": {
     "node": "24.10.0"
@@ -23,7 +27,11 @@
   },
   "license": "MIT",
   "dependencies": {
+    "@ai-sdk/google": "^3.0.29",
+    "@inquirer/prompts": "^8.2.1",
     "@modelcontextprotocol/sdk": "^1.26.0",
+    "ai": "^6.0.91",
+    "dotenv": "^17.3.1",
     "zod": "^4.3.6"
   }
 }
